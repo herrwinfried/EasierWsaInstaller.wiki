@@ -1,0 +1,6 @@
+- You must have a minimum Windows 11 device. It is adjusted for Windows 11 only.
+- [Virtual Machine Platform Must Be Active]()
+- [Developer Mode must be active.]() **(Applicable if you are going to use the opengapps + wsa method.)**
+- [WSL](https://aka.ms/wslstorepage)
+- [Ubuntu](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6) or [openSUSE Tumbleweed](https://www.microsoft.com/en-us/p/opensuse-tumbleweed/9mssk2zxxn11)
+- [Powershell Core(7+)](https://www.microsoft.com/en-us/p/powershell/9mz1snwt0n5d) **(Applicable if you are going to use the WSA-Gui project.)**
