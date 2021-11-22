@@ -1,0 +1,2 @@
+- Create a folder named `wsaproject` under the `C` directory. (`C:\wsaproject`)
+- Create a folder named `wsa` under the `C` directory. (`C:\wsa`)
